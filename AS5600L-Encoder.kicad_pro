@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "NEMA23.kicad_pro",
+    "filename": "AS5600L-Encoder.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -660,8 +660,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "NEMA23.kicad_sch",
-        "name": "NEMA23",
+        "filename": "AS5600L-Encoder.kicad_sch",
+        "name": "AS5600L-Encoder",
         "uuid": "bda9e694-d34d-43a1-a704-bc58f918b9c4"
       }
     ],

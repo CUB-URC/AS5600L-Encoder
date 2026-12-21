@@ -1658,7 +1658,7 @@
 			(uuid "72070fd4-f638-4192-970a-5adfee19a809")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR06")
 					(unit 1)
@@ -1737,7 +1737,7 @@
 			(uuid "b9d6ef91-bee1-4e82-8884-d24f92c7c968")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR08")
 					(unit 1)
@@ -1815,7 +1815,7 @@
 			(uuid "11e3bbe4-e2c5-419c-9877-f4255b9a8786")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR02")
 					(unit 1)
@@ -1894,7 +1894,7 @@
 			(uuid "053e51b9-34c6-4ce7-9cf6-40c1d2b58a6f")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR010")
 					(unit 1)
@@ -1992,7 +1992,7 @@
 			(uuid "36972a1d-f765-4fc0-b64e-bcc5d8116577")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "U1")
 					(unit 1)
@@ -2072,7 +2072,7 @@
 			(uuid "de48b289-9e63-4995-acb3-f5619de8b37c")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "C2")
 					(unit 1)
@@ -2163,7 +2163,7 @@
 			(uuid "7fc62648-9f5c-4176-acd4-18d7e6994d0e")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "J2")
 					(unit 1)
@@ -2242,7 +2242,7 @@
 			(uuid "b4c3d2f2-028b-49d8-aaee-7de664171952")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR04")
 					(unit 1)
@@ -2321,7 +2321,7 @@
 			(uuid "54791cea-d69b-4eab-96f2-19388ab9743d")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR01")
 					(unit 1)
@@ -2400,7 +2400,7 @@
 			(uuid "646287ae-65d6-4619-9fae-4eaf4d0c550d")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "C1")
 					(unit 1)
@@ -2491,7 +2491,7 @@
 			(uuid "77621218-16d2-475b-8ed6-33eb7287d00a")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "J1")
 					(unit 1)
@@ -2570,7 +2570,7 @@
 			(uuid "3f2fe459-5592-467f-b489-776992090a98")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "JP1")
 					(unit 1)
@@ -2648,7 +2648,7 @@
 			(uuid "68fadd27-a275-440c-beaa-addaa9664ec5")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR03")
 					(unit 1)
@@ -2727,7 +2727,7 @@
 			(uuid "30fc49c6-1ebd-41ae-bb8a-07e4970b2123")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR05")
 					(unit 1)
@@ -2806,7 +2806,7 @@
 			(uuid "1a7cf17d-dfe1-47e2-bb2b-bb61d32443ec")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR07")
 					(unit 1)
@@ -2885,7 +2885,7 @@
 			(uuid "e8c73a73-b004-422e-98c0-2d1368bda194")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "#PWR09")
 					(unit 1)
@@ -2966,7 +2966,7 @@
 			(uuid "c9e5c796-6b22-41e1-aacb-4807b3c7fd2c")
 		)
 		(instances
-			(project "NEMA18"
+			(project "AS5600L-Encoder"
 				(path "/bda9e694-d34d-43a1-a704-bc58f918b9c4"
 					(reference "R3")
 					(unit 1)
